@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Screen Blocker</string>
+    <string name="service_desc">Screen par khuli app/website dekhta hai aur block list wali ko band kar deta hai.</string>
+</resources>
